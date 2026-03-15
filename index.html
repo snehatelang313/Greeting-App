@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greeting App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <div class="background-layer background-layer--confetti"></div>
+      <div class="background-layer background-layer--burst"></div>
+      <div class="background-layer background-layer--popper"></div>
+
+      <main class="card">
+        <h1 class="card__title">Greeting App</h1>
+        <p class="card__subtitle">Enter your name to get a special greeting.</p>
+
+        <label for="nameInput" class="card__label">Enter Your Name</label>
+        <input
+          id="nameInput"
+          class="card__input"
+          type="text"
+          placeholder="Type your name here"
+          autocomplete="off"
+        />
+
+        <button id="greetButton" class="card__button">Greet</button>
+
+        <p id="greetingText" class="card__greeting" aria-live="polite"></p>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

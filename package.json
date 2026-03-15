@@ -1,0 +1,11 @@
+{
+  "name": "greeting-app-vanilla",
+  "version": "1.0.0",
+  "description": "A modern greeting web application with randomized background animations.",
+  "private": true,
+  "scripts": {
+    "dev":"npx serve.",
+    "start": "npx serve ."
+  }
+}
+
